@@ -1,0 +1,23 @@
+[project]
+name = "safe-loan-ai"
+version = "0.1.0"
+description = "Explainable, robust, and safety-aware loan default prediction"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.41,<2",
+    "pandas>=2.2,<3",
+    "numpy>=2.0,<3",
+    "scikit-learn>=1.5,<2",
+    "shap>=0.46,<1",
+    "fairlearn>=0.11,<1",
+    "matplotlib>=3.9,<4",
+    "joblib>=1.4,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3,<9"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
